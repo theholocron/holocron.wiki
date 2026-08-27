@@ -1,7 +1,4 @@
-# ADR 0001: Cloudflare Pages for PR Preview Deployments
-
-**Date:** 2026-08-26
-**Status:** Accepted
+**Date:** 2026-08-26 | **Status:** Accepted
 
 ## Context
 
